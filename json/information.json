@@ -1,0 +1,12 @@
+{
+    "FirstName": "Nawraa",
+    "LastName": "Alshakhoori",
+    "Age": 21,
+    "Previous schools": [
+        {
+            "school_name": "Ghazi",
+            "final_grade": 95
+        }
+    ],
+    "Finished senior": false
+}
