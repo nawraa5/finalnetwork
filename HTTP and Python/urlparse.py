@@ -5,6 +5,8 @@ url= "https://www.google.com/"
 
 t=urlparse(url)
 
+
+
 print(t,"\n")
 
 
